@@ -552,7 +552,7 @@
   \paragraphstyle
 }{%
   \par
-  \vspace{2mm}
+  % \vspace{2mm}
 }
 
 % Define an environment for cventry
@@ -575,6 +575,7 @@
       \entrypositionstyle{#1} & \entrydatestyle{#4} \\}
     \multicolumn{2}{L{\textwidth}}{\descriptionstyle{#5}}
   \end{tabular*}%
+  \vspace{1mm}
 }
 
 % Define an environment for cvsubentry
@@ -639,15 +640,16 @@
 
 % Define an environment for cvitems(for cventry)
 \newenvironment{cvitems}{%
-  \vspace{-4.0mm}
+  \vspace{-5.0mm}
   \begin{justify}
   \begin{itemize}[leftmargin=2ex, nosep, noitemsep]
     \setlength{\parskip}{0pt}
     \renewcommand{\labelitemi}{\bullet}
 }{%
+  % \vspace{-3.0mm}
   \end{itemize}
   \end{justify}
-  \vspace{-4.0mm}
+  % \vspace{-3.0mm}
 }
 
 
